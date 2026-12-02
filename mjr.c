@@ -122,8 +122,6 @@ int main(int argc, char** argv)
     LIBXML_TEST_VERSION
     atexit(&cleanup);
 
-    xmlIndentTreeOutput = 1;
-
     if (argc == 2) {
         xmlDocPtr result = loadFile(argv[1]);
         if (result) {
